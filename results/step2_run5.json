@@ -1,0 +1,29 @@
+{
+  "run": 5,
+  "p50_ms": 0.3733,
+  "p95_ms": 0.6758,
+  "p99_ms": 0.6965,
+  "mean_ms": 0.4274,
+  "first_call_ms": 1.7078,
+  "throughput_per_s": 2339.8,
+  "warmup_ms": [
+    1.7078,
+    0.649,
+    0.4981,
+    0.4098,
+    0.38,
+    0.3797,
+    0.4056,
+    0.5767,
+    0.4916,
+    0.5041
+  ],
+  "env": {
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cores": 20,
+    "torch_threads": 14,
+    "torch": "2.15.0+cpu",
+    "python": "3.11.9",
+    "os": "Windows-10-10.0.26100-SP0"
+  }
+}
