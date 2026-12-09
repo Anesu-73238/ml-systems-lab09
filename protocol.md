@@ -18,4 +18,7 @@
 
 **Known limitations:** Windows scheduling noise, thermal throttling, CPU boost clocks.
 
-**Amendment (after measuring):** Run 1 was the first process after setup (cold file cache and idle CPU: p50 1.418 ms, first call 72 ms). It is reported but excluded from the run-to-run spread. Two extra runs (6, 7) were added so 5 valid runs remain.
+**Amendment (after measuring):** Run 1 was the first process after setup (cold file cache and idle CPU: p50 1.418 ms, first call 72 ms). It is reported but excluded from the run-to-run spread. Two extra runs (6, 7) were added so 6 valid runs (2-7) remain.
+
+
+**Note (step 7):** PyTorch and ONNX Runtime both used 14 threads. Run 0 of each was discarded as warm-up and the runtime order alternated between runs.
